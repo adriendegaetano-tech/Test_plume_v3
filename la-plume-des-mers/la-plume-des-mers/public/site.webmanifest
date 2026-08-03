@@ -1,0 +1,10 @@
+{
+  "name": "La Plume des Mers",
+  "short_name": "La Plume des Mers",
+  "description": "La Plume des Mers — Trouville-sur-Mer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F4EE",
+  "theme_color": "#0B2545",
+  "icons": []
+}
